@@ -1,0 +1,29 @@
+THIRD-PARTY FONTS AND CODE IN QUISH
+===================================
+
+Fonts (all SIL Open Font License 1.1; the full text of each is beside it):
+
+  Source Serif 4 Semibold    OFL-SourceSerif4.txt    (c) Adobe
+  Inter Regular / SemiBold   OFL-Inter.txt           (c) The Inter Project Authors
+  JetBrains Mono Regular     OFL-JetBrainsMono.txt   (c) The JetBrains Mono Project Authors
+
+The fonts are bundled unmodified. Under the OFL they may be redistributed with
+software, but not sold on their own.
+
+Code compiled into the binary:
+
+  quirc      ISC licence   (c) Daniel Beer          quirc-LICENSE
+  qrcodegen  MIT licence   (c) Project Nayuki       qrcodegen-LICENSE
+  LVGL 9.5   MIT licence   (c) LVGL Kft             LVGL-LICENSE
+  TJpgDec    ChaN licence  (c) ChaN (inside LVGL)   TJpgDec-NOTICE
+             (no restriction on use, commercial included; keep the notice)
+
+Linked from the system at run time, not shipped in this package: FreeType,
+libpng, libjpeg-turbo, zlib, fmt and the C/C++ runtimes, each under its own
+permissive licence from Debian.
+
+Every licence above allows Quish to be used, modified and sold, in a product
+or on its own, provided these notices travel with it.
+
+The grading engine (engine/gk_*) is forked from Gatekeeper, MIT, by the same
+author as Quish.
